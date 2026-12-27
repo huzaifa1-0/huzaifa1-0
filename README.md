@@ -37,8 +37,3 @@ Have a problem you want to solve with AI, or a process you want to automate? Tel
 
 <a href="https://www.linkedin.com/in/huzaifarashid1/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-linkedin.svg" alt="LinkedIn" /></a>
 <a href="https://huzaifa1-0.github.io/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-portfolio.svg" alt="Portfolio" /></a>
-
-## GitHub Activity & Stats
-
-<img height="200" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=huzaifa1-0&theme=transparent" alt="GitHub stats for huzaifa1-0" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huzaifa1-0&theme=transparent" alt="GitHub contributions for huzaifa1-0 in the last year" />
