@@ -3,7 +3,7 @@
 Most AI projects stall between an impressive demo and something a business can rely on. I build the second kind, from the model to the application around it to the infrastructure that keeps it running.
 
 <a href="https://www.linkedin.com/in/huzaifarashid1/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-linkedin.svg" alt="LinkedIn" /></a>
-<a href="https://huzaifa1-0.github.io/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-portfolio.svg" alt="Portfolio" /></a>
+<a href="https://huzaifa1-0-github-io.vercel.app/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-portfolio.svg" alt="Portfolio" /></a>
 
 ## Why teams work with me
 
@@ -36,4 +36,4 @@ Most AI projects stall between an impressive demo and something a business can r
 Have a problem you want to solve with AI, or a process you want to automate? Tell me what you are trying to build and what data you have. I will reply with how I would approach it, a rough timeline, and anything that could make it harder than it looks.
 
 <a href="https://www.linkedin.com/in/huzaifarashid1/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-linkedin.svg" alt="LinkedIn" /></a>
-<a href="https://huzaifa1-0.github.io/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-portfolio.svg" alt="Portfolio" /></a>
+<a href="https://huzaifa1-0-github-io.vercel.app/"><img height="44" src="https://raw.githubusercontent.com/huzaifa1-0/huzaifa1-0/main/assets/btn-portfolio.svg" alt="Portfolio" /></a>
